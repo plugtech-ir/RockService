@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Service | قوانین و پشتیبانی</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root { font-family: 'Vazirmatn', 'Poppins', sans-serif; }
+        body { background-color: #0f172a; color: #f8fafc; overflow-x: hidden; }
+        
+        /* Background Blobs */
+        .blob { position: absolute; filter: blur(80px); z-index: -1; opacity: 0.5; animation: float 10s infinite ease-in-out alternate; }
+        .blob-1 { top: -10%; left: -10%; width: 400px; height: 400px; background: #4f46e5; }
+        .blob-2 { bottom: -10%; right: -10%; width: 500px; height: 500px; background: #9333ea; animation-delay: -5s; }
+
+        /* Glassmorphism */
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        
+        /* Animations */
+        @keyframes float { 0% { transform: translateY(0px); } 100% { transform: translateY(-20px); } }
+        .fade-in { opacity: 0; transform: translateY(30px); animation: fadeIn 0.8s forwards; }
+        @keyframes fadeIn { to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="min-h-screen relative flex flex-col items-center pt-24 pb-12 px-4 sm:px-6 lg:px-8">
+
+    <!-- Background Blobs -->
+    <div class="blob blob-1 rounded-full fixed"></div>
+    <div class="blob blob-2 rounded-full fixed"></div>
+
+    <!-- Navbar -->
+    <nav class="glass fixed top-0 left-0 w-full z-50 px-6 py-4 flex justify-between items-center">
+        <div class="text-xl font-black bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500" style="font-family: 'Poppins', sans-serif;">
+            Rock Service
+        </div>
+        <div class="flex gap-4">
+            <a href="index.html" class="text-gray-300 hover:text-white transition">دانلودها</a>
+            <a href="rules.html" class="text-white font-bold border-b-2 border-purple-500 pb-1 hover:text-purple-400 transition">قوانین و پشتیبانی</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="w-full max-w-4xl mx-auto z-10 mt-8">
+        
+        <!-- Header -->
+        <div class="text-center mb-12 fade-in">
+            <h1 class="text-4xl md:text-5xl font-black mb-4 text-white">قوانین و پشتیبانی</h1>
+            <p class="text-gray-400">لطفاً پیش از استفاده از خدمات راک سرویس، موارد زیر را مطالعه کنید.</p>
+        </div>
+
+        <!-- Rules Section -->
+        <div class="glass rounded-3xl p-8 mb-8 fade-in" style="animation-delay: 0.1s;">
+            <div class="flex items-center mb-6">
+                <div class="w-12 h-12 rounded-full bg-blue-500/20 flex items-center justify-center ml-4 text-blue-400">
+                    <i class="fa-solid fa-scale-balanced text-xl"></i>
+                </div>
+                <h2 class="text-2xl font-bold">قوانین استفاده از راک سرویس</h2>
+            </div>
+            <ul class="space-y-4 text-gray-300 leading-relaxed list-disc list-inside marker:text-purple-500">
+                <li>استفاده از سرویس‌های <strong>Rock Service</strong> برای هرگونه فعالیت غیرقانونی، هک، فیشینگ و اسپم اکیداً ممنوع است.</li>
+                <li>مسئولیت حفظ و نگهداری از لینک‌ها و کانفیگ‌های خریداری شده بر عهده کاربر می‌باشد.</li>
+                <li>استفاده همزمان بیش از حد مجاز (تعداد کاربر تعیین شده در زمان خرید) باعث مسدود شدن خودکار سرویس خواهد شد.</li>
+                <li>تیم راک سرویس متعهد به حفظ حریم خصوصی شماست و هیچ‌گونه اطلاعاتی از ترافیک مصرفی شما ذخیره نمی‌شود.</li>
+            </ul>
+        </div>
+
+        <!-- Support Section -->
+        <div class="glass rounded-3xl p-8 text-center fade-in" style="animation-delay: 0.2s;">
+            <div class="w-16 h-16 rounded-full bg-purple-500/20 flex items-center justify-center mx-auto mb-4 text-purple-400">
+                <i class="fa-brands fa-telegram text-3xl"></i>
+            </div>
+            <h2 class="text-2xl font-bold mb-4">نیاز به راهنمایی دارید؟</h2>
+            <p class="text-gray-300 mb-6">برای خرید سرویس، تمدید، یا رفع مشکلات فنی می‌توانید به صورت ۲۴ ساعته با پشتیبانی راک سرویس در تلگرام در ارتباط باشید.</p>
+            
+            <!-- Telegram Support Button -->
+            <a href="https://t.me/Drclutch0" target="_blank" class="inline-flex items-center justify-center py-3 px-8 rounded-xl bg-gradient-to-r from-blue-500 to-blue-600 text-white font-bold hover:from-blue-400 hover:to-blue-500 transition-all shadow-lg shadow-blue-500/30 transform hover:-translate-y-1">
+                <i class="fa-brands fa-telegram text-xl ml-2"></i>
+                ارتباط با پشتیبانی: Drclutch0@
+            </a>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-20 text-center text-gray-500 text-sm fade-in z-10" style="animation-delay: 0.3s;">
+        <p>© 2024 Rock Service. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
