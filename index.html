@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Service | دانلود اپلیکیشن‌ها</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Vazirmatn:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root { font-family: 'Vazirmatn', 'Poppins', sans-serif; }
+        body { background-color: #0f172a; color: #f8fafc; overflow-x: hidden; }
+        
+        /* Background Blobs */
+        .blob { position: absolute; filter: blur(80px); z-index: -1; opacity: 0.5; animation: float 10s infinite ease-in-out alternate; }
+        .blob-1 { top: -10%; left: -10%; width: 400px; height: 400px; background: #4f46e5; }
+        .blob-2 { bottom: -10%; right: -10%; width: 500px; height: 500px; background: #9333ea; animation-delay: -5s; }
+
+        /* Glassmorphism */
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .glass-card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .glass-card:hover { transform: translateY(-10px) scale(1.02); border-color: rgba(168, 85, 247, 0.5); box-shadow: 0 20px 40px -10px rgba(147, 51, 234, 0.3); }
+
+        /* Animations */
+        @keyframes float { 0% { transform: translateY(0px); } 100% { transform: translateY(-20px); } }
+        .animate-float { animation: float 3s ease-in-out infinite alternate; }
+        .fade-in { opacity: 0; transform: translateY(30px); animation: fadeIn 0.8s forwards; }
+        @keyframes fadeIn { to { opacity: 1; transform: translateY(0); } }
+        
+        .delay-1 { animation-delay: 0.1s; } .delay-2 { animation-delay: 0.2s; } .delay-3 { animation-delay: 0.3s; }
+    </style>
+</head>
+<body class="min-h-screen relative flex flex-col items-center pt-24 pb-12 px-4 sm:px-6 lg:px-8">
+
+    <!-- Background Blobs -->
+    <div class="blob blob-1 rounded-full fixed"></div>
+    <div class="blob blob-2 rounded-full fixed"></div>
+
+    <!-- Navbar -->
+    <nav class="glass fixed top-0 left-0 w-full z-50 px-6 py-4 flex justify-between items-center">
+        <div class="text-xl font-black bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-purple-500" style="font-family: 'Poppins', sans-serif;">
+            Rock Service
+        </div>
+        <div class="flex gap-4">
+            <a href="index.html" class="text-white font-bold border-b-2 border-purple-500 pb-1 hover:text-purple-400 transition">دانلودها</a>
+            <a href="rules.html" class="text-gray-300 hover:text-white transition">قوانین و پشتیبانی</a>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <div class="text-center max-w-3xl mx-auto mb-16 fade-in mt-8">
+        <div class="inline-block mb-4 animate-float">
+            <div class="w-24 h-24 rounded-full bg-gradient-to-tr from-indigo-500 to-purple-600 flex items-center justify-center shadow-lg shadow-purple-500/50 mx-auto">
+                <i class="fa-solid fa-rocket text-4xl text-white"></i>
+            </div>
+        </div>
+        <h1 class="text-5xl md:text-6xl font-black mb-4 bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-indigo-400 to-purple-500" style="font-family: 'Poppins', sans-serif;">
+            Rock Service
+        </h1>
+        <p class="text-lg md:text-xl text-gray-300 font-light">
+            کلاینت مورد نظر خود را برای اتصال سریع و امن به راک سرویس انتخاب کنید.
+        </p>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto w-full z-10">
+        <!-- Android -->
+        <div class="glass glass-card rounded-3xl p-8 text-center fade-in delay-1">
+            <i class="fa-brands fa-android text-6xl text-green-400 mb-6 drop-shadow-[0_0_15px_rgba(74,222,128,0.5)]"></i>
+            <h2 class="text-2xl font-bold mb-2">Android</h2>
+            <p class="text-gray-400 mb-6 text-sm">v2rayNG / NekoBox</p>
+            <a href="#" class="inline-block w-full py-3 px-6 rounded-xl bg-gradient-to-r from-green-500 to-emerald-600 text-white font-bold hover:from-green-400 hover:to-emerald-500 transition-all shadow-lg shadow-green-500/30">
+                <i class="fa-solid fa-download ml-2"></i> دانلود اندروید
+            </a>
+        </div>
+
+        <!-- Windows -->
+        <div class="glass glass-card rounded-3xl p-8 text-center fade-in delay-2">
+            <i class="fa-brands fa-windows text-6xl text-blue-400 mb-6 drop-shadow-[0_0_15px_rgba(96,165,250,0.5)]"></i>
+            <h2 class="text-2xl font-bold mb-2">Windows</h2>
+            <p class="text-gray-400 mb-6 text-sm">v2rayN / Nekoray</p>
+            <a href="#" class="inline-block w-full py-3 px-6 rounded-xl bg-gradient-to-r from-blue-500 to-cyan-600 text-white font-bold hover:from-blue-400 hover:to-cyan-500 transition-all shadow-lg shadow-blue-500/30">
+                <i class="fa-solid fa-download ml-2"></i> دانلود ویندوز
+            </a>
+        </div>
+
+        <!-- iOS -->
+        <div class="glass glass-card rounded-3xl p-8 text-center fade-in delay-3">
+            <i class="fa-brands fa-apple text-6xl text-gray-200 mb-6 drop-shadow-[0_0_15px_rgba(229,231,235,0.5)]"></i>
+            <h2 class="text-2xl font-bold mb-2">iOS</h2>
+            <p class="text-gray-400 mb-6 text-sm">V2Box / Shadowrocket</p>
+            <a href="#" class="inline-block w-full py-3 px-6 rounded-xl bg-gradient-to-r from-gray-600 to-gray-800 text-white font-bold hover:from-gray-500 hover:to-gray-700 transition-all shadow-lg shadow-gray-600/30">
+                <i class="fa-brands fa-app-store ml-2"></i> اپ استور
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-20 text-center text-gray-500 text-sm fade-in delay-3 z-10">
+        <p>© 2024 Rock Service. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
